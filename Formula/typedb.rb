@@ -6,16 +6,16 @@
 class Typedb < Formula
   desc "The power of programming, in your database"
   homepage "https://typedb.com"
-  version "3.15.0"
+  version "3.16.0-rc0"
 
   on_arm do
-    url "https://repo.typedb.com/public/public-release/raw/names/typedb-all-mac-arm64/versions/3.15.0/typedb-all-mac-arm64-3.15.0.zip"
-    sha256 "1ac70cb489ea090bb982e434c47fcfa43260fd9d907a23d0cb2609e9c67aa70e"
+    url "https://repo.typedb.com/public/public-release/raw/names/typedb-all-mac-arm64/versions/3.16.0-rc0/typedb-all-mac-arm64-3.16.0-rc0.zip"
+    sha256 "f885cbfe5386250510af85862d793e0e0cccee73a20865d996127bc04b2afc80"
   end
 
   on_intel do
-    url "https://repo.typedb.com/public/public-release/raw/names/typedb-all-mac-x86_64/versions/3.15.0/typedb-all-mac-x86_64-3.15.0.zip"
-    sha256 "b580a0790e7bec56856e1c02b5a5610c2dadc62afd044a2d8150d7568f2a1b3c"
+    url "https://repo.typedb.com/public/public-release/raw/names/typedb-all-mac-x86_64/versions/3.16.0-rc0/typedb-all-mac-x86_64-3.16.0-rc0.zip"
+    sha256 "a196ebc09616cd652c05264fe59ed6792ef98b5610e604e881de2bc71c7067d8"
   end
 
   license "MPL-2.0"
